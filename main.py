@@ -3,9 +3,10 @@ import streamlit as st
 from pathlib import Path
 from datetime import datetime as dt
 import plotly.express as px
+import nltk
 from nltk.sentiment import SentimentIntensityAnalyzer
 
-
+nltk.data.path.append(str(Path(__file__).parent / 'nltk_data'))
 Diary = glob.glob('diary/*.txt')
 
 analyzer = SentimentIntensityAnalyzer()
