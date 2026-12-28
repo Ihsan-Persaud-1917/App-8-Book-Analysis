@@ -7,7 +7,7 @@ import nltk
 from nltk.sentiment import SentimentIntensityAnalyzer
 
 nltk.data.path.append(str(Path(__file__).parent / 'nltk_data'))
-Diary = glob.glob('diary/*.txt')
+Diary = sorted(glob.glob('diary/*.txt'))
 
 analyzer = SentimentIntensityAnalyzer()
 
